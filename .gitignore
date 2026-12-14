@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Vendored NVIDIA Ising-Decoding clone (pulled by scripts/setup_ising.py)
+third_party/
+# Model weights, Willow data, and run outputs
+/models/
+/data/
+/outputs/
+google_105Q_surface_code_d3_d5_d7/
+results/*/hf_cache/
+figures/out/
+
+# Only README.md is tracked as markdown
+*.md
+!README.md
