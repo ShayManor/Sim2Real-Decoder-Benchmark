@@ -1,0 +1,2 @@
+distance,basis,orientation,rounds,decoder,model,shots,n_errors,ler,ler_per_cycle,decode_seconds,note
+3,X,q10_7,30,uf,-,5000,977,0.1954,0.008192288495183664,2.1275974430609494,

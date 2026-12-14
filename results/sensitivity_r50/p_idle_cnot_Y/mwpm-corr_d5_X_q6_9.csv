@@ -1,0 +1,2 @@
+distance,basis,orientation,rounds,decoder,model,shots,n_errors,ler,ler_per_cycle,decode_seconds,note
+5,X,q6_9,50,mwpm-corr,-,20000,5276,0.2638,0.00744333268610603,2.641908067977056,

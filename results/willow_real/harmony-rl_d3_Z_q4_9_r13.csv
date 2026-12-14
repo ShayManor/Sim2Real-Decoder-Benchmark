@@ -1,0 +1,2 @@
+distance,basis,orientation,rounds,decoder,model,shots,n_errors,ler,ler_per_cycle,decode_seconds,note
+3,Z,q4_9,13,harmony-rl,-,10000,733,0.0733,0.0060601637190098034,48.92668183520436,

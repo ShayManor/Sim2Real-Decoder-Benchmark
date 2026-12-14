@@ -1,0 +1,5 @@
+distance,basis,orientation,rounds,decoder,model,shots,n_errors,ler,ler_per_cycle,decode_seconds,note
+3,Z,q8_5,1,ising,fast,20000,0,nan,nan,0.0,skipped: rounds<2
+3,Z,q8_5,10,ising,fast,20000,2328,0.1164,0.013076355711770571,10.623535468010232,"R=9,rot=XV"
+3,Z,q8_5,13,ising,fast,20000,2667,0.13335,0.011789565847482919,13.900000222958624,"R=9,rot=XV"
+3,Z,q8_5,30,ising,fast,20000,4504,0.2252,0.009877212154314419,32.95473969890736,"R=9,rot=XV"
