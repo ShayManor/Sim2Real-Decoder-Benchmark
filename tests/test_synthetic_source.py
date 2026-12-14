@@ -17,6 +17,7 @@ from ising_sim2real.decoders.pymatching_decoder import PyMatchingDecoder
 from ising_sim2real.ingest.hf import discover_configs_hf
 from ising_sim2real.ingest.synthetic import build_rung_dem, sample_config
 from ising_sim2real.metrics import logical_error_per_cycle, logical_error_rate
+from ising_sim2real.paths import ISING_CODE
 
 REAL_ALL = Path(__file__).resolve().parent.parent / "results" / "willow_real" / "eval_all.csv"
 
@@ -177,6 +178,7 @@ def test_fit_rung_requires_patch():
         build_rung_dem("fit", None, 2e-3)  # type: ignore[arg-type]
 
 
+@pytest.mark.skipif(not ISING_CODE.exists(), reason="vendored Ising-Decoding code absent")
 def test_fit_rung_dem_matches_shipped_layout(cfg):
     from ising_sim2real.ingest.willow import patch_key
 
@@ -196,6 +198,7 @@ def test_cli_accepts_fit_rung_choice(monkeypatch):
     assert rc == 1
 
 
+@pytest.mark.skipif(not ISING_CODE.exists(), reason="vendored Ising-Decoding code absent")
 def test_fit_mwpm_reasonably_close_to_real_row(cfg):
     """Validation gate for the fit rung: unlike the purely-synthetic rungs
     (which must decode CLEANER than real hardware), a rung whose noise model is
@@ -247,6 +250,7 @@ def test_fit_mwpm_reasonably_close_to_real_row(cfg):
     )
 
 
+@pytest.mark.skipif(not ISING_CODE.exists(), reason="vendored Ising-Decoding code absent")
 def test_fit_sampling_is_seed_reproducible(cfg):
     from ising_sim2real.ingest.willow import patch_key
 
