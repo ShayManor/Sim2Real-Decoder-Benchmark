@@ -45,6 +45,8 @@ LABEL = {
     "google-harmony": "Google Harmony (shipped)",
     "google-harmony-rl": "Google Harmony, RL prior (shipped)",
     "google-libra-rl": "Google Libra, RL prior (shipped)",
+    "tesseract-5z-univ": "Tesseract (5-zone unsupervised, cross-run)",
+    "tesseract-5z-online": "Tesseract (5-zone unsupervised, online)",
 }
 
 

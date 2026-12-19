@@ -22,76 +22,80 @@ Willow, over the same configurations for every entry: all patches, both bases, a
 
 | Rank | Decoder | LER per cycle (10⁻³) | Shots / config | Latency (µs / shot) |
 |---:|---|---:|---:|---:|
-| 1 | Google Harmony, RL prior (shipped) | 7.147 | 50k | n/a |
-| 2 | Harmony (RL prior) | 7.196 | 10k | 5,043 |
-| 3 | Tesseract | 7.384 | 10k | 1,253 |
-| 4 | Google correlated matching, RL prior (shipped) | 7.393 | 50k | n/a |
-| 5 | MWPF | 7.398 | 10k | 6,172 |
-| 6 | Harmony | 7.509 | 10k | 5,168 |
-| 7 | Google Harmony (shipped) | 7.586 | 50k | n/a |
-| 8 | Correlated MWPM (RL prior) | 7.861 | 50k | 4 |
-| 9 | BeliefMatching | 8.146 | 10k | 1,222 |
-| 10 | Google correlated matching (shipped) | 8.176 | 50k | n/a |
-| 11 | BP+OSD (RL prior) | 8.271 | 10k | 1,418 |
-| 12 | Correlated MWPM | 8.663 | 50k | 4 |
-| 13 | BP+OSD | 9.358 | 10k | 1,181 |
-| 14 | MWPM (RL prior) | 9.517 | 50k | 1 |
-| 15 | MWPM | 9.947 | 50k | 1 |
-| 16 | BP+LSD (RL prior) | 11.263 | 50k | 366 |
-| 17 | Union-Find | 12.121 | 10k | 208 |
-| 18 | BP+LSD | 13.092 | 50k | 336 |
-| 19 | Ising-fast + MWPM | 14.661 | 50k | 705 |
-| 20 | Ising-accurate + MWPM | 14.963 | 50k | 1,311 |
+| 1 | Tesseract (5-zone unsupervised, online) | 7.108 | 50k | 2,123 |
+| 2 | Google Harmony, RL prior (shipped) | 7.147 | 50k | n/a |
+| 3 | Tesseract (5-zone unsupervised, cross-run) | 7.168 | 50k | 2,148 |
+| 4 | Harmony (RL prior) | 7.196 | 10k | 5,043 |
+| 5 | Tesseract | 7.384 | 10k | 1,253 |
+| 6 | Google correlated matching, RL prior (shipped) | 7.393 | 50k | n/a |
+| 7 | MWPF | 7.398 | 10k | 6,172 |
+| 8 | Harmony | 7.509 | 10k | 5,168 |
+| 9 | Google Harmony (shipped) | 7.586 | 50k | n/a |
+| 10 | Correlated MWPM (RL prior) | 7.861 | 50k | 4 |
+| 11 | BeliefMatching | 8.146 | 10k | 1,222 |
+| 12 | Google correlated matching (shipped) | 8.176 | 50k | n/a |
+| 13 | BP+OSD (RL prior) | 8.271 | 10k | 1,418 |
+| 14 | Correlated MWPM | 8.663 | 50k | 4 |
+| 15 | BP+OSD | 9.358 | 10k | 1,181 |
+| 16 | MWPM (RL prior) | 9.517 | 50k | 1 |
+| 17 | MWPM | 9.947 | 50k | 1 |
+| 18 | BP+LSD (RL prior) | 11.263 | 50k | 366 |
+| 19 | Union-Find | 12.121 | 10k | 208 |
+| 20 | BP+LSD | 13.092 | 50k | 336 |
+| 21 | Ising-fast + MWPM | 14.661 | 50k | 705 |
+| 22 | Ising-accurate + MWPM | 14.963 | 50k | 1,311 |
 
 **d = 5**
 
 | Rank | Decoder | LER per cycle (10⁻³) | Shots / config | Latency (µs / shot) |
 |---:|---|---:|---:|---:|
 | 1 | Harmony (RL prior) | 3.414 | 10k | 34,799 |
-| 2 | Google Harmony, RL prior (shipped) | 3.496 | 50k | n/a |
-| 3 | Tesseract | 3.519 | 10k | 49,842 |
-| 4 | Harmony | 3.647 | 10k | 35,008 |
-| 5 | Google Harmony (shipped) | 3.699 | 50k | n/a |
-| 6 | Google correlated matching, RL prior (shipped) | 3.868 | 50k | n/a |
-| 7 | Correlated MWPM (RL prior) | 4.059 | 50k | 19 |
-| 8 | Google correlated matching (shipped) | 4.201 | 50k | n/a |
-| 9 | BeliefMatching | 4.209 | 10k | 9,748 |
-| 10 | Correlated MWPM | 4.268 | 50k | 19 |
-| 11 | MWPF | 4.461 | 10k | 63,226 |
-| 12 | BP+OSD (RL prior) | 5.680 | 10k | 31,986 |
-| 13 | MWPM (RL prior) | 6.013 | 50k | 7 |
-| 14 | MWPM | 6.219 | 50k | 7 |
-| 15 | BP+OSD | 6.594 | 10k | 31,478 |
-| 16 | BP+LSD (RL prior) | 8.011 | 50k | 3,254 |
-| 17 | BP+LSD | 9.592 | 50k | 3,335 |
-| 18 | Union-Find | 13.282 | 10k | 1,217 |
-| 19 | Ising-accurate + MWPM | 19.073 | 50k | 4,167 |
-| 20 | Ising-fast + MWPM | 20.026 | 50k | 2,220 |
+| 2 | Tesseract (5-zone unsupervised, cross-run) | 3.422 | 50k | 80,892 |
+| 3 | Google Harmony, RL prior (shipped) | 3.496 | 50k | n/a |
+| 4 | Tesseract | 3.519 | 10k | 49,842 |
+| 5 | Harmony | 3.647 | 10k | 35,008 |
+| 6 | Google Harmony (shipped) | 3.699 | 50k | n/a |
+| 7 | Google correlated matching, RL prior (shipped) | 3.868 | 50k | n/a |
+| 8 | Correlated MWPM (RL prior) | 4.059 | 50k | 19 |
+| 9 | Google correlated matching (shipped) | 4.201 | 50k | n/a |
+| 10 | BeliefMatching | 4.209 | 10k | 9,748 |
+| 11 | Correlated MWPM | 4.268 | 50k | 19 |
+| 12 | MWPF | 4.461 | 10k | 63,226 |
+| 13 | BP+OSD (RL prior) | 5.680 | 10k | 31,986 |
+| 14 | MWPM (RL prior) | 6.013 | 50k | 7 |
+| 15 | MWPM | 6.219 | 50k | 7 |
+| 16 | BP+OSD | 6.594 | 10k | 31,478 |
+| 17 | BP+LSD (RL prior) | 8.011 | 50k | 3,254 |
+| 18 | BP+LSD | 9.592 | 50k | 3,335 |
+| 19 | Union-Find | 13.282 | 10k | 1,217 |
+| 20 | Ising-accurate + MWPM | 19.073 | 50k | 4,167 |
+| 21 | Ising-fast + MWPM | 20.026 | 50k | 2,220 |
 
 **d = 7**
 
 | Rank | Decoder | LER per cycle (10⁻³) | Shots / config | Latency (µs / shot) |
 |---:|---|---:|---:|---:|
-| 1 | Google Harmony, RL prior (shipped) | 1.619 | 50k | n/a |
-| 2 | Tesseract | 1.665 | 10k | 305,501 |
-| 3 | Harmony (RL prior) | 1.697 | 10k | 118,468 |
-| 4 | Google Harmony (shipped) | 1.715 | 50k | n/a |
-| 5 | Harmony | 1.747 | 10k | 121,394 |
-| 6 | Google correlated matching, RL prior (shipped) | 1.913 | 50k | n/a |
-| 7 | Correlated MWPM (RL prior) | 1.971 | 50k | 46 |
-| 8 | Google correlated matching (shipped) | 2.034 | 50k | n/a |
-| 9 | Correlated MWPM | 2.069 | 50k | 44 |
-| 10 | BeliefMatching | 2.169 | 10k | 26,052 |
-| 11 | MWPF | 3.083 | 10k | 141,677 |
-| 12 | MWPM (RL prior) | 3.547 | 50k | 17 |
-| 13 | MWPM | 3.661 | 50k | 17 |
-| 14 | BP+OSD (RL prior) | 3.801 | 10k | 181,940 |
-| 15 | BP+OSD | 4.324 | 10k | 182,085 |
-| 16 | BP+LSD (RL prior) | 4.922 | 50k | 11,293 |
-| 17 | BP+LSD | 5.914 | 50k | 11,744 |
-| 18 | Union-Find | 14.426 | 10k | 4,546 |
-| 19 | Ising-accurate + MWPM | 25.986 | 50k | 9,609 |
-| 20 | Ising-fast + MWPM | 26.910 | 50k | 5,086 |
+| 1 | Tesseract (5-zone unsupervised, cross-run) | 1.533 | 50k | 450,346 |
+| 2 | Google Harmony, RL prior (shipped) | 1.619 | 50k | n/a |
+| 3 | Tesseract | 1.665 | 10k | 305,501 |
+| 4 | Harmony (RL prior) | 1.697 | 10k | 118,468 |
+| 5 | Google Harmony (shipped) | 1.715 | 50k | n/a |
+| 6 | Harmony | 1.747 | 10k | 121,394 |
+| 7 | Google correlated matching, RL prior (shipped) | 1.913 | 50k | n/a |
+| 8 | Correlated MWPM (RL prior) | 1.971 | 50k | 46 |
+| 9 | Google correlated matching (shipped) | 2.034 | 50k | n/a |
+| 10 | Correlated MWPM | 2.069 | 50k | 44 |
+| 11 | BeliefMatching | 2.169 | 10k | 26,052 |
+| 12 | MWPF | 3.083 | 10k | 141,677 |
+| 13 | MWPM (RL prior) | 3.547 | 50k | 17 |
+| 14 | MWPM | 3.661 | 50k | 17 |
+| 15 | BP+OSD (RL prior) | 3.801 | 10k | 181,940 |
+| 16 | BP+OSD | 4.324 | 10k | 182,085 |
+| 17 | BP+LSD (RL prior) | 4.922 | 50k | 11,293 |
+| 18 | BP+LSD | 5.914 | 50k | 11,744 |
+| 19 | Union-Find | 14.426 | 10k | 4,546 |
+| 20 | Ising-accurate + MWPM | 25.986 | 50k | 9,609 |
+| 21 | Ising-fast + MWPM | 26.910 | 50k | 5,086 |
 
 <!-- leaderboard:end -->
 
